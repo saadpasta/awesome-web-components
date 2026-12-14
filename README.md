@@ -7,6 +7,7 @@
 ### JavaScript Snippets 🎊
 
 ### Html And Css Snippets 🎉
+- [CryptoRill Price Ticker](./CryptoRill%20Price%20Ticker) - Live crypto price ticker web component with price, 24-hour change, and sparkline.
 
 # Contribution
 
